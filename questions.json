@@ -1,0 +1,206 @@
+{
+  "heading": "G9_Literary Devices Part 2",
+  "topics": [
+    {
+      "heading": "Literary Devices Part 2",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Identify the literary device used:<br> \"Long before the first warning bell rang, a cold certainty settled in my chest that the day would unravel in ways none of us expected.\""
+    ],
+    "options": [
+      { "text": "Flashback" },
+      { "text": "Foreshadowing" },
+      { "text": "Euphemism" },
+      { "text": "Hyperbole" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which sentence contains hyperbole?"
+    ],
+    "options": [
+      { "text": "The moment she opened the letter, her heartbeat stumbled into a slower rhythm." },
+      { "text": "I was so embarrassed I wished I could shrink small enough to disappear into the cracks of the pavement." },
+      { "text": "He described the event with a seriousness that made the room still." },
+      { "text": "The afternoon sun cast a long shadow across the courtyard." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which option uses a euphemism?"
+    ],
+    "options": [
+      { "text": "They informed us that the project had been ‘temporarily paused’, though it was clearly cancelled." },
+      { "text": "The waves clawed violently at the rocks below." },
+      { "text": "His regret settled on him like a heavy winter coat." },
+      { "text": "Thunder rolled across the sky, echoing in deep growls." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Which sentence contains a flashback?"
+    ],
+    "options": [
+      { "text": "The distant clock tower chimed, reminding me that the night would soon swallow the last of the light." },
+      { "text": "Whenever I hear that tune, I am pulled back to the night I first stepped into that empty house." },
+      { "text": "The air thickened with warnings that none of us could fully understand." },
+      { "text": "The silence felt sharp enough to slice through the room." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Which of the following is NOT an example of foreshadowing?"
+    ],
+    "options": [
+      { "text": "She hesitated before answering, as though her silence carried the weight of decisions yet to come." },
+      { "text": "A storm gathered far on the horizon, though the village remained strangely calm." },
+      { "text": "He often remembered how his father’s sharp words shaped the course of his early life." },
+      { "text": "There was something unsettling in the way the dog refused to approach the gate that evening." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Pick the option that uses hyperbole."
+    ],
+    "options": [
+      { "text": "The library was so silent I thought even my thoughts might echo across the shelves." },
+      { "text": "Her words softened the room, taking the tension out of the air." },
+      { "text": "Every year, he revisited the place where his uncle disappeared." },
+      { "text": "She described the upcoming exam as ‘challenging’, though she had studied thoroughly." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which sentence contains a euphemism?"
+    ],
+    "options": [
+      { "text": "The politician claimed they were simply ‘reallocating resources’, avoiding the word ‘budget cuts’." },
+      { "text": "Fear sprinted up my spine the moment the lights flickered." },
+      { "text": "His voice cracked like thin ice beneath a sudden weight." },
+      { "text": "The air trembled with the first hints of the coming disaster." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Identify the device used:<br> \"Whenever I smell the ocean breeze, I’m transported back to the afternoon my brother boarded that ship for the last time.\""
+    ],
+    "options": [
+      { "text": "Foreshadowing" },
+      { "text": "Euphemism" },
+      { "text": "Flashback" },
+      { "text": "Hyperbole" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which sentence uses foreshadowing?"
+    ],
+    "options": [
+      { "text": "The broken fence felt like a scar the garden had long since learned to carry." },
+      { "text": "The manager kept saying the situation was ‘less than ideal’, though everyone sensed disaster looming." },
+      { "text": "A strange quiet settled over the street, as though the city itself were holding its breath for what came next." },
+      { "text": "He repeated the instructions, certain no one had listened the first time." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Which of the following is NOT an example of hyperbole?"
+    ],
+    "options": [
+      { "text": "I carried so many bags I felt as though my arms would snap clean off." },
+      { "text": "She studied for so long she believed her brain might dissolve into the pages." },
+      { "text": "He said the meeting lasted ‘forever’, though it was an hour at most." },
+      { "text": "The teacher quietly reminded him to check his spelling one more time." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "What is the meaning of the word “peremptory”?"
+    ],
+    "options": [
+      { "text": "Strongly associated with a particular smell or memory" },
+      { "text": "Treated as sacred or deeply respected" },
+      { "text": "Insisting on immediate obedience; commanding or abrupt" },
+      { "text": "Given easily without effort or struggle" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Complete the sentence using the correct option:<br> \"The old hall was ________, filled with the faint scent of polished wood and forgotten stories.\""
+    ],
+    "options": [
+      { "text": "peremptory" },
+      { "text": "redolent" },
+      { "text": "hallowed" },
+      { "text": "born with a silver spoon in one’s mouth" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "What does the idiom “born with a silver spoon in one’s mouth” mean?"
+    ],
+    "options": [
+      { "text": "Someone is given opportunities easily without effort." },
+      { "text": "Someone comes from a wealthy or privileged background." },
+      { "text": "Someone receives something unexpectedly." },
+      { "text": "Something feels sacred or holy." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Complete the sentence using the correct option:<br> \"The ancient grounds were considered ________, and no one dared to speak loudly while walking across them.\""
+    ],
+    "options": [
+      { "text": "hallowed" },
+      { "text": "peremptory" },
+      { "text": "handed on a silver platter" },
+      { "text": "redolent" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Which option correctly completes the sentence?<br> \"He never had to work for his achievements; everything was simply ________.\""
+    ],
+    "options": [
+      { "text": "born with a silver spoon in one’s mouth" },
+      { "text": "peremptory" },
+      { "text": "hallowed" },
+      { "text": "handed to him on a silver platter" }
+    ],
+    "answer": 3
+  }
+]
+
+    }
+  ]
+}
